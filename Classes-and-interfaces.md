@@ -2,5 +2,6 @@ dtlCore is separated in some kind of modules where a module can consist of Inter
 
 ### Item serialization 
 
-This module has the following classes: _ItemAttribute_, _ItemFlag_.
-This module has the following Annotations: _@Attribute_.
+**This module has the following classes**: _ItemAttribute_, _ItemFlag_.
+
+**This module has the following Annotations**: _@Attribute_.
