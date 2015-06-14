@@ -4,7 +4,7 @@ Here you can check and learn how to use the Dtl API features.
 
 ## Core API
 
-** Extending the API's functionality ** 
+**Extending the API's functionality**
 ---
 [Classes and Interfaces](classes)
 
@@ -12,7 +12,7 @@ Here you can check and learn how to use the Dtl API features.
 
 [Item Flags](flags)
 
-** Using the API's functionality **
+**Using the API's functionality**
 ---
 [The dItem class](ditem)
 
